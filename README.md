@@ -15,7 +15,7 @@
  <a href="linkedin.com/in/mohib-ullah-42b429271">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=LinkedIn&logoColor=white" alt="LinkedIn Badge"/>
 </a>
- <a href="mailto:mohibullahafridi2020@gmail.com">
+ <a href="info@mohibdigital.com">
     <img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=Gmail&logoColor=white" alt="Gmail Badge"/>
 </a>
 <!--   <a href="https://www.youtube.com/channel/UCzvRaprYPhvAplMK36Gu0kw">
